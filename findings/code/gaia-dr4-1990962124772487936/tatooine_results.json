@@ -1,0 +1,47 @@
+{
+  "source_id": 1990962124772487936,
+  "n_rv": 33,
+  "rv_baseline_days": 1662.04,
+  "P1_days": 14.376248,
+  "T01_gaia_days": 1835.7294,
+  "e1": 0.2083,
+  "omega1_deg": 211.36,
+  "K1_kms": 17.186,
+  "gamma_kms": -1.495,
+  "chi2_1k": 17.35,
+  "dof_1k": 27,
+  "chi2_red_1k": 0.643,
+  "rms_resid_kms": 0.556,
+  "rv_slope_kms_yr": [
+    -0.005,
+    0.097
+  ],
+  "K2_fixed_kms": [
+    -0.276,
+    0.255
+  ],
+  "K2_free_95_997_kms": [
+    0.584,
+    0.764
+  ],
+  "M_B_Msun": 0.249,
+  "M_out_95_mjup": 39.8,
+  "M_out_free_3sig_mjup": 52.3,
+  "M_out_fixed_3sig_mjup": 57.6,
+  "M_p_astro_mjup": [
+    12.56,
+    3.54
+  ],
+  "a_p_au": 2.487,
+  "a_crit_au": 0.386,
+  "a_p_over_acrit": 6.43,
+  "phi_mut_deg_p16_50_84": [
+    9.4,
+    17.0,
+    25.1
+  ],
+  "phot_n": 125,
+  "phot_baseline_days": 1965.74,
+  "g_median": 10.5676,
+  "g_mad_mmag": 0.98
+}
